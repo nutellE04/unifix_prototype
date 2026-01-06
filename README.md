@@ -1,16 +1,6 @@
 # unifix_prototype
 
-A new Flutter project.
+A community-based app that compiles complaints of damaged public university facilities into one place for ease of action by authorities.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This app is my submission for Project 1 of my CSM3114 Framework-Based Mobile Application Development subject.
+Muhammad Haziq Irfan bin Azman (S72327)
